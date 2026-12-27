@@ -1,0 +1,12 @@
+{
+  "version": "33.0.9",
+  "base": "https://cdn.jsdelivr.net/gh/jgraph/drawio@cdf72adce764bcc945fab900b1213df3013418ec/src/main/webapp/",
+  "scripts": {
+    "js/app.min.js": "sha256-xSQzeUvogJvsoMq7UQ+zYGnd9csY/uqwn0IwxIT8ihQ=",
+    "js/shapes-14-6-5.min.js": "sha256-ZIX/LdxhGaXWUUsJJ1Oscp6OPfdHz8hZMiabFcw8Es4=",
+    "js/stencils.min.js": "sha256-02+M0cfln4hERvodn2W2hLcFuSbpYhDUVVtijAPGs3Y=",
+    "js/extensions.min.js": "sha256-yLo09k2eiWuNWJCyIVFIOCi4UQvwMVw9VJgpCKsZYRM=",
+    "js/orgchart.min.js": "sha256-aOBpd59qnjRfJb/mEODyoFaQ50dgLqjqVUadBsqS9fU=",
+    "js/plantuml/drawio-plantuml.min.js": "sha256-+tk8rXPkCUtvL6jRjemGGcImjSsAQbdI3jJsuM4NIY8="
+  }
+}

@@ -1,0 +1,5 @@
+/* Diagram pages use the whole width and height of the window. Only pages that hold a full-page diagram are touched. */
+@media screen{
+  .main .scroller > .page:has(.plg-full > .plg-frame[data-plugin="diagrams"]){max-width:none;padding:20px clamp(12px,3vw,40px) 20px}
+  .plg-full > .plg-frame[data-plugin="diagrams"]{min-height:max(420px,calc(100vh - 290px))}
+}

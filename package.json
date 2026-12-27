@@ -1,0 +1,16 @@
+{
+  "private": true,
+  "type": "module",
+  "description": "Only for tools/vendor.mjs, which packs Excalidraw into vendor/excalidraw.txt. The plugin itself has no install step.",
+  "scripts": {
+    "vendor": "node tools/vendor.mjs",
+    "build": "node tools/build.mjs",
+    "test": "node --test tests/unit.test.mjs"
+  },
+  "devDependencies": {
+    "@excalidraw/excalidraw": "0.18.1",
+    "esbuild": "^0.25.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  }
+}

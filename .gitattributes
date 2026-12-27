@@ -1,0 +1,4 @@
+* text=auto eol=lf
+vendor/excalidraw.txt -diff
+main.js -diff
+dist/*.json -diff

@@ -1,0 +1,17 @@
+{
+  "id": "diagrams",
+  "name": "Diagrams",
+  "version": "1.0.0",
+  "api": 1,
+  "author": "offidia",
+  "url": "https://github.com/cr545l/offidia-plugin-diagrams",
+  "description": "Excalidraw and draw.io diagrams in your pages. Type /Excalidraw or /draw.io, or make a full page from the sidebar's + menu. Each diagram is saved in the document as an SVG with the editable diagram inside. Excalidraw works offline; the draw.io editor is downloaded from cdn.jsdelivr.net when you edit. The plugin cannot read your notes.",
+  "locales": {
+    "ko": { "name": "다이어그램", "description": "페이지에 Excalidraw와 draw.io 다이어그램을 넣습니다. /Excalidraw나 /draw.io를 입력하거나 사이드바의 + 메뉴에서 전체 페이지로 만드세요. 다이어그램은 편집 데이터가 담긴 SVG로 문서 안에 저장됩니다. Excalidraw는 오프라인에서도 되고, draw.io 편집기는 편집할 때 cdn.jsdelivr.net에서 내려받습니다. 노트 내용은 읽지 못합니다." },
+    "ja": { "name": "ダイアグラム", "description": "ページに Excalidraw と draw.io の図を追加します。/Excalidraw または /draw.io と入力するか、サイドバーの + メニューから全ページで作成します。図は編集データを含む SVG として文書に保存されます。Excalidraw はオフラインで動作し、draw.io エディタは編集時に cdn.jsdelivr.net からダウンロードします。ノートの内容は読み取れません。" },
+    "zh": { "name": "图表", "description": "在页面中使用 Excalidraw 和 draw.io 图表。输入 /Excalidraw 或 /draw.io，或从侧边栏的 + 菜单新建整页图表。图表以内含可编辑数据的 SVG 保存在文档中。Excalidraw 可离线使用；draw.io 编辑器在编辑时从 cdn.jsdelivr.net 下载。插件无法读取你的笔记。" },
+    "es": { "name": "Diagramas", "description": "Diagramas de Excalidraw y draw.io en tus páginas. Escribe /Excalidraw o /draw.io, o crea una página completa desde el menú + de la barra lateral. Se guardan en el documento como SVG con el diagrama editable dentro. Excalidraw funciona sin conexión; el editor draw.io se descarga de cdn.jsdelivr.net al editar. El plugin no puede leer tus notas." },
+    "fr": { "name": "Diagrammes", "description": "Des diagrammes Excalidraw et draw.io dans vos pages. Tapez /Excalidraw ou /draw.io, ou créez une page entière depuis le menu + de la barre latérale. Ils sont enregistrés dans le document en SVG, diagramme modifiable inclus. Excalidraw fonctionne hors ligne ; l’éditeur draw.io est téléchargé depuis cdn.jsdelivr.net à la modification. Le plugin ne peut pas lire vos notes." }
+  },
+  "permissions": ["net:https://cdn.jsdelivr.net"]
+}
